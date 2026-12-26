@@ -302,12 +302,16 @@ export const birthdayContent = {
 
   music: {
     src: './music/our-song.mp3',
-    title: 'আমাদের ভালোবাসার সুর',
+    youtubeId: 'nAw2ooeubSQ',
+    youtubeUrl: 'https://youtu.be/nAw2ooeubSQ?si=DiAEHrUy1HAMYiqv',
+    title: 'শুভ জন্মদিনের পিয়ানো সুর',
     fallbackNote: 'মৃদু পিয়ানো সুর চলছে',
+    loadingNote: 'সুরটি তৈরি হচ্ছে...',
     playLabel: 'সুর চালাও',
     pauseLabel: 'সুর থামাও',
     muteLabel: 'শব্দ বন্ধ করো',
     unmuteLabel: 'শব্দ চালু করো',
+    openExternalLabel: 'ইউটিউবে শোনো',
     errorNote: 'সুরটি এই মুহূর্তে চালু করা যাচ্ছে না',
   },
 };
