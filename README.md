@@ -1,131 +1,138 @@
-# For My Sonai ❤️ – A Little Universe of Love
+# শুধু তোমার জন্য, সোনাই ❤️
 
-A complete, premium-quality, fully interactive romantic surprise website built with love for **Nasrin** (*Sonai*).
-
----
-
-## 🌹 Live Experience Overview
-
-- **Cinematic Welcome Screen**: An interactive 3D envelope with a wax seal that bursts open with rose petal confetti to welcome Nasrin to her little universe.
-- **Main Hero**: A romantic universe greeting with floating hearts, gentle gradients, and a glowing CTA.
-- **Our Story Timeline**: An interactive relationship milestone timeline with editable dates, descriptions, and photos.
-- **100 Little Reasons**: An interactive 3D flip card reader with 100 thoughtful reasons, category filters, and a "Surprise Me 🎲" randomizer.
-- **Memory Gallery**: A responsive Polaroid-style masonry gallery with washi tape accents, handwritten captions, and a full-screen lightbox modal.
-- **Open When... Letters**: 6 sealed interactive envelopes with wax seals that open into heartfelt vintage stationery letters.
-- **Little Surprise Quiz**: A playful 5-question love trivia quiz with instant sweet feedback and an animated victory celebration card.
-- **Final Surprise**: An emotional dark burgundy climax with a pulsing glowing heart, heartfelt message, and a full-screen **"Virtual Hug 🤗"** celebration with heart confetti.
-- **Floating Music Player**: An audio player with play/pause, volume control, mute, and animated sound visualizer bars, powered by a built-in royalty-free romantic lullaby synthesizer + custom MP3 support.
+A complete, luxury, mobile-first **Bengali birthday surprise website** made with love for **Nasrin** (*Sonai*) by **Arkya**.
 
 ---
 
-## 🎨 Color Palette & Design System
+## ✨ Features Included
 
-- **Deep Romantic Red**: `#8B1538`
-- **Rose Pink**: `#F4A6B8`
-- **Soft Pink**: `#FCE4EC`
-- **Cream**: `#FFF8F5`
-- **Burgundy**: `#4A1025`
-- **White**: `#FFFFFF`
-- **Accents**: Gold `#D4AF37`
-- **Typography**: `Playfair Display`, `Cormorant Garamond`, `Great Vibes` (cursive), and `Plus Jakarta Sans`.
+- **Loading Screen**: Soft romantic heart loading screen in Bengali.
+- **Cinematic Welcome Screen**: Full-screen pink & deep-red gradient, floating hearts, drifting rose petals, sparkles, and heart-burst reveal button.
+- **Birthday Hero & Interactive Cake**: Heartfelt Bengali birthday greeting with an interactive tiered cake, flickering glowing candles, blowing-out smoke animation, confetti burst, and wish reveal.
+- **Polaroid Photo Gallery**: Scrapbook-style responsive grid for 8 photos (`sonai-1.jpg` – `sonai-8.jpg`) with graceful luxury placeholders and a full-screen keyboard/touch-friendly lightbox.
+- **Our Love Story Timeline**: Vertical glowing timeline with 5 editable chapter entries and scroll-triggered animations.
+- **Why You Are Special**: 10 interactive 3D flip cards revealing romantic Bengali messages with a progress counter, Reveal All, and Reset controls.
+- **A Letter From My Heart**: Animated pink envelope with wax heart seal opening onto lined stationery paper rendered in `Noto Serif Bengali`.
+- **Secret Gift Surprise**: Luxury mystery gift box with satin champagne ribbon that pops open with confetti and reveals a heartfelt message.
+- **Final Emotional Screen**: Cinematic deep burgundy-pink finale with glowing hearts, quote, signature (`ইতি, তোমার Arkya ❤️`), and beating heart centerpiece.
+- **Floating Music Player**: Optional romantic background music (`public/music/our-song.mp3`) with play/pause, mute/unmute, animated sound bars, `sessionStorage` visit preference, and a gentle built-in Web Audio API piano music-box fallback when no MP3 is placed yet.
+- **Mobile-First & WhatsApp Ready**: Built for 320px–desktop screens, Android Chrome, iPhone Safari, WhatsApp in-app browser, custom heart favicon, and Open Graph preview image (`public/og-preview.jpg`).
 
 ---
 
-## 🛠️ Personalising the Website
-
-**You only need to edit one file to customize everything:**
+## 🗂️ Project Structure
 
 ```text
-src/data/loveContent.ts
+src/
+  components/
+    WelcomeScreen.jsx
+    BirthdayHero.jsx
+    PhotoGallery.jsx
+    LoveTimeline.jsx
+    SpecialReasons.jsx
+    LoveLetter.jsx
+    GiftSurprise.jsx
+    FinalScreen.jsx
+    MusicPlayer.jsx
+    FloatingHearts.jsx
+  data/
+    birthdayContent.js
+  styles/
+    global.css
+    animations.css
+  App.jsx
+  main.jsx
+
+public/
+  images/          # Put sonai-1.jpg ... sonai-8.jpg here
+  music/           # Put our-song.mp3 here
+  favicon.ico
+  og-preview.jpg   # Open Graph preview image for WhatsApp
+  404.html
 ```
 
-In this single file, you can modify:
-1. **Personal Details**: Her name, nickname ("Sonai"), your nickname, and signature.
-2. **Story Timeline**: Dates and stories for your first meeting, first conversation, special memories, and milestones.
-3. **100 Reasons**: Add, edit, or customize any of the 100 reasons why she is special.
-4. **Memory Gallery**: Image paths, titles, and captions for your photos.
-5. **Open When... Letters**: The full text of the 6 letters.
-6. **Quiz**: Questions, answers, and sweet feedback notes.
-7. **Final Surprise**: The final love note and the message for the "Virtual Hug" popup.
-8. **Music**: Custom MP3 path and track title.
+---
+
+## 🛠️ Personalizing Everything
+
+All names, greetings, captions, timeline entries, 10 reasons, full love letter, secret gift message, and music settings live in one single file:
+
+```text
+src/data/birthdayContent.js
+```
+
+> **Important Name Rule:** Always keep the sender name as **`Arkya`** in English (`ইতি,\nতোমার Arkya ❤️`).
 
 ---
 
-## 📸 How to Add Your Own Photos
+## 📸 Adding Your Photos
 
-1. Drop your image files into:
-   ```text
-   public/gallery/
-   ```
-   *(For example: `photo1.jpg`, `photo2.jpg`, etc.)*
+Place your photos inside `public/images/` using these exact filenames:
 
-2. Open `src/data/loveContent.ts` and update the `gallery.items` list:
-   ```typescript
-   {
-     id: "photo-1",
-     title: "Our Date Night",
-     caption: "Your smile was brighter than all the city lights. ✨",
-     date: "October 2026",
-     image: "/gallery/photo1.jpg",
-     tilt: -1.5,
-   }
-   ```
-3. Save the file. The photos will immediately appear in the Polaroid gallery with full lightbox support!
+- `sonai-1.jpg`
+- `sonai-2.jpg`
+- `sonai-3.jpg`
+- `sonai-4.jpg`
+- `sonai-5.jpg`
+- `sonai-6.jpg`
+- `sonai-7.jpg`
+- `sonai-8.jpg`
+
+Missing photos automatically display an attractive romantic placeholder card with no broken image icons.
 
 ---
 
-## 🎵 How to Add Your Own Music
+## 🎵 Adding Your Song
 
-1. Put your favorite song or MP3 file into:
-   ```text
-   public/music/romantic-melody.mp3
-   ```
-2. In `src/data/loveContent.ts`, verify or update:
-   ```typescript
-   music: {
-     trackTitle: "Our Favorite Song",
-     artist: "Artist Name",
-     audioSrc: "/music/romantic-melody.mp3",
-     initialVolume: 0.6,
-   }
-   ```
-3. **Built-in Fallback**: If no MP3 file is provided, the website automatically plays a soothing romantic piano & harp chime lullaby using the Web Audio API—meaning it will never trigger a broken audio error!
+Place your MP3 file here:
+
+```text
+public/music/our-song.mp3
+```
+
+If the file is absent, the player gracefully switches to a soft, royalty-free Web Audio API romantic music-box lullaby with zero console errors.
 
 ---
 
-## 🚀 Running Locally
+## 🚀 Local Development & Build
 
 ```bash
-# 1. Install dependencies
 npm install
-
-# 2. Start development server
 npm run dev
 ```
 
-Open your browser at `http://localhost:5173/` to view the website.
+To create a production build and preview it locally:
+
+```bash
+npm run build
+npm run preview
+```
 
 ---
 
-## 🌐 Deploying to Vercel or GitHub Pages
+## 🌐 Deployment
 
-### Deploying to Vercel (Recommended)
-1. Push your repository to GitHub.
-2. Go to [Vercel](https://vercel.com) and click **"Add New Project"**.
-3. Import your GitHub repository.
-4. Framework preset: **Vite**.
-5. Click **Deploy**. Your site will be live on a custom `.vercel.app` URL in seconds!
+### Option 1: Vercel (Recommended)
+1. Push your code to GitHub.
+2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import this repository.
+3. `vercel.json` is already configured (Framework: **Vite**, Build: `npm run build`, Output: `dist`).
+4. Click **Deploy**.
+5. After deploying, update `og:image` and `twitter:image` inside `index.html` to your live HTTPS domain (e.g. `https://your-site.vercel.app/og-preview.jpg`) so WhatsApp shows the luxury preview thumbnail.
 
-### Deploying to GitHub Pages
-1. Build the production files:
-   ```bash
-   npm run build
-   ```
-2. The `dist/` folder contains the ready-to-deploy static website.
-3. You can deploy using GitHub Actions or push the `dist` folder to a `gh-pages` branch.
+### Option 2: GitHub Pages
+A workflow is already included at `.github/workflows/deploy.yml` and `package.json` includes `gh-pages`:
+
+```bash
+npm run deploy
+```
+
+Make sure **Settings → Pages → Source** is set to **GitHub Actions** (if using the workflow) or **`gh-pages` branch** (if running `npm run deploy`).
 
 ---
 
-## ❤️ Made with Love
+## ❤️ Note
 
-Dedicated to **Nasrin** (*Sonai*). May this little universe bring a warm smile to her face!
+Made with love for **Nasrin** (*Sonai*).
+
+ইতি,
+তোমার Arkya ❤️

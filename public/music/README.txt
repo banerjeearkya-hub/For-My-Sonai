@@ -1,20 +1,8 @@
-=======================================================
-❤️ HOW TO ADD YOUR OWN BACKGROUND MUSIC
-=======================================================
+তোমার পছন্দের রোমান্টিক গানটি এই ফোল্ডারে এই নামে রাখো:
 
-1. Copy your romantic song / MP3 file into this folder:
-   c:\Users\Arkya\OneDrive\Desktop\MAgra mariners\public\music\romantic-melody.mp3
+our-song.mp3
 
-2. In `src/data/loveContent.ts`, verify or update:
-   music: {
-     trackTitle: "Your Song Name",
-     artist: "Artist Name",
-     audioSrc: "/music/romantic-melody.mp3",
-     initialVolume: 0.6
-   }
+সম্পূর্ণ পাথ:
+public/music/our-song.mp3
 
-3. That's it!
-   NOTE: Even if no MP3 file is placed here, the website automatically plays
-   a gentle, royalty-free romantic piano & harp chime lullaby using the built-in
-   Web Audio synthesizer, so it never gives a broken audio error!
-=======================================================
+ফাইলটি না থাকলে ওয়েবসাইটটি স্বয়ংক্রিয়ভাবে একটি নরম রোমান্টিক পিয়ানো সুর বাজাবে, কোনো ত্রুটি দেখাবে না।
