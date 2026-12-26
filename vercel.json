@@ -19,7 +19,16 @@
       ]
     },
     {
-      "source": "/(images|music|og-preview.jpg)(.*)",
+      "source": "/(sw.js|manifest.json)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(images|music|og-preview.jpg|pwa-.*|apple-touch-icon.png)(.*)",
       "headers": [
         {
           "key": "Cache-Control",

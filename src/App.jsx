@@ -106,14 +106,15 @@ export default function App() {
               role="status"
               aria-live="polite"
             >
-              <div className="relative mb-5 flex h-20 w-20 items-center justify-center">
+              <div className="relative mb-5 flex h-24 w-24 items-center justify-center">
                 <span
                   aria-hidden="true"
-                  className="animate-pulse-ring absolute inset-0 rounded-full border border-[#F8DCC5]/55"
+                  className="animate-pulse-ring absolute inset-0 rounded-3xl border border-[#F8DCC5]/55"
                 />
-                <Heart
-                  className="animate-heart-beat h-12 w-12 fill-[#FF4D8D] text-[#FFE0E8]"
-                  strokeWidth={1.6}
+                <img
+                  src="./pwa-192x192.png"
+                  alt=""
+                  className="animate-heart-beat h-20 w-20 rounded-3xl border border-[#F8DCC5]/45 shadow-[0_14px_38px_rgba(255,77,141,0.45)]"
                 />
               </div>
               <p className="font-serif-bn text-lg font-medium text-[#FFE8EE] sm:text-xl">

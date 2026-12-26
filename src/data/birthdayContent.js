@@ -298,6 +298,16 @@ export const birthdayContent = {
     signatureLine: 'তোমার Arkya ❤️',
     backToTopLabel: 'আবার শুরু থেকে দেখো',
     footerNote: 'ভালোবাসা দিয়ে তৈরি, শুধু নাসরিনের জন্মদিনের জন্য ❤️',
+    installButton: 'ফোনে অ্যাপ হিসেবে সেভ করো',
+    installedNote: 'তোমার ফোনে সেভ করা আছে ❤️',
+    installModalTitle: 'তোমার ফোনে সেভ করো ❤️',
+    installModalSubtitle: 'যেন যখন খুশি, এক ছুঁয়েই আমাদের এই উপহারটি খুলে দেখতে পারো।',
+    androidLabel: 'Android (Chrome)',
+    androidHint: 'উপরের তিনটি ডট (⋮) ছুঁয়ে "Add to Home screen" বা "Install app" নির্বাচন করো।',
+    iosLabel: 'iPhone (Safari)',
+    iosHint: 'নিচের Share আইকনটি ছুঁয়ে "Add to Home Screen" নির্বাচন করো।',
+    whatsappHint: 'WhatsApp-এর ভেতরে খুললে আগে উপরে থেকে "Open in Chrome" বা Safari-তে খুলে নাও।',
+    closeModalLabel: 'ঠিক আছে',
   },
 
   music: {
