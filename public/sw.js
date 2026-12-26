@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'sonai-birthday-v1';
+const CACHE_VERSION = 'sonai-birthday-v2';
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const ASSET_CACHE = `${CACHE_VERSION}-assets`;
 const FONT_CACHE = `${CACHE_VERSION}-fonts`;

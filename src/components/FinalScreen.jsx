@@ -206,14 +206,14 @@ export default function FinalScreen() {
                 <X className="h-4 w-4" />
               </button>
 
-              <div className="mb-4 flex items-center gap-3.5">
+              <div className="mb-4 flex items-center gap-3.5 pr-10">
                 <img
                   src="./pwa-192x192.png"
                   alt="Sonai ❤️"
-                  className="h-14 w-14 rounded-2xl border border-[#F8DCC5] shadow-md"
+                  className="h-14 w-14 shrink-0 rounded-2xl border border-[#F8DCC5] shadow-md"
                 />
-                <div>
-                  <h3 className="font-serif-bn text-xl font-bold text-[#8B1538]">
+                <div className="min-w-0">
+                  <h3 className="font-serif-bn text-lg font-bold leading-snug text-[#8B1538] sm:text-xl">
                     {final.installModalTitle}
                   </h3>
                   <p className="text-xs leading-relaxed text-[#783349]">
